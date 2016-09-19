@@ -1,0 +1,5 @@
+This github project provides the core platform for search, discovery and curation of online learning resources which is used to run edspire.com, a search engine for online learning resources.
+
+Billions of people around the world right now, do not have access to the best educational resources available. That ranges from students in formal education in the UK, with limited teacher time and library resources, to vocational skills learners trying to learn outside of formal educational institutions, to people in the developing world with little access to high quality education.
+
+Our search maps conceptual content (what something is about) to context (the background and perspective of the learner). From this we can build a powerful recommendation engine which can suggest alternative resources, based on user preferences and metadata analysis, allowing users to build evolving personal curricula. This engine attempts to calculate an objective estimate of the likely efficacy of resources, rather than just collating subjective feedback.
